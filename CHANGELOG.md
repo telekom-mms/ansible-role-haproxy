@@ -1,11 +1,12 @@
 # Changelog
 
-## [1.1.2](https://github.com/telekom-mms/ansible-role-haproxy/tree/1.1.2) (2026-12-17)
+## [1.1.2](https://github.com/telekom-mms/ansible-role-haproxy/tree/1.1.2) (2026-12-24)
 
 [Full Changelog](https://github.com/telekom-mms/ansible-role-haproxy/compare/1.1.1...1.1.2)
 
 **Merged pull requests:**
 
+- Update telekom-mms/.github digest to 15ef524 [\#32](https://github.com/telekom-mms/ansible-role-haproxy/pull/32) ([renovate[bot]](https://github.com/apps/renovate))
 - Update telekom-mms/.github digest to b39563e [\#31](https://github.com/telekom-mms/ansible-role-haproxy/pull/31) ([renovate[bot]](https://github.com/apps/renovate))
 - Remove debian11 molecule tests [\#30](https://github.com/telekom-mms/ansible-role-haproxy/pull/30) ([beechesII](https://github.com/beechesII))
 - Update actions/setup-python digest to 6d4fd22 [\#29](https://github.com/telekom-mms/ansible-role-haproxy/pull/29) ([renovate[bot]](https://github.com/apps/renovate))
